@@ -13,6 +13,8 @@
 </p>
 
 > 🪙 Conversor de Monedas es una aplicación de consola desarrollada con Node.js que permite convertir monedas y realizar operaciones aritméticas con valores monetarios. 💻 Este proyecto demuestra el uso de librerías NPM como currency.js para manejo preciso de valores monetarios y readline-sync para interfaces interactivas. 📚 Conversión entre COP, USD y EUR, operaciones aritméticas y historial de conversiones todo en una aplicación sencilla pero funcional
+>
+> Link Video: https://youtu.be/Pfj-YjguWik
 
 ---
 
