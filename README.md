@@ -1147,14 +1147,15 @@ Este proyecto demuestra:
 
 ---
 ### Información de Contacto
+- **Desarrolladores**: Daniel Vinasco, Ricardo Palomino, Santiago Romero
 - **GitHub**: [@DanielSantiagoV](https://github.com/DanielSantiagoV)
 
 
 ---
 
 <p align="center">
-  Developed with ❤️ by Estudiantes de Bases de Datos<br>
-  🔥 <b><a href="https://github.com/DanielSantiagoV">Visit my GitHub</a></b> 🚀
+  Developed with ❤️ by Daniel Vinasco, Ricardo Palomino & Santiago Romero<br>
+  🔥 <b><a href="https://github.com/DanielSantiagoV">Visit our GitHub</a></b> 🚀
 </p>
 
 
