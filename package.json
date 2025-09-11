@@ -1,0 +1,22 @@
+{
+  "name": "conversor-monedas",
+  "version": "1.0.0",
+  "description": "Aplicación de consola para convertir monedas y realizar operaciones monetarias",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "monedas",
+    "conversor",
+    "currency",
+    "nodejs"
+  ],
+  "author": "Tu nombre",
+  "license": "MIT",
+  "dependencies": {
+    "currency.js": "^2.0.4",
+    "readline-sync": "^1.4.10"
+  }
+}
